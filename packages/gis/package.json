@@ -11,5 +11,5 @@
   },
   "files": ["dist"],
   "scripts": { "build": "tsc -p tsconfig.build.json", "typecheck": "tsc --noEmit -p tsconfig.json", "test": "vitest run src" },
-  "dependencies": { "@ryadom/types": "0.1.0", "@maplibre/maplibre-gl-style-spec": "26.11.0" }
+  "dependencies": { "@ryadom/types": "0.1.0", "@maplibre/maplibre-gl-style-spec": "27.0.0" }
 }
