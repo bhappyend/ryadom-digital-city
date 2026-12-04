@@ -14,7 +14,7 @@
   "dependencies": {
     "@ryadom/accounts-types": "0.1.0",
     "argon2": "0.45.2",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "@nestjs/common": "12.6.3",
     "@nestjs/core": "12.6.3",
     "@nestjs/platform-express": "12.6.3",
